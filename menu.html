@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SpicyBite Menu</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+body{
+background:#f8f9fa;
+}
+
+.food-card{
+transition:0.3s;
+}
+
+.food-card:hover{
+transform:scale(1.03);
+}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand fw-bold" href="index.html">
+SpicyBite
+</a>
+<div>
+<i class="fa-solid fa-cart-shopping text-warning"></i>
+<span id="cart-count"
+class="badge bg-warning text-dark">
+0
+</span>
+</div>
+
+</div>
+</nav>
+<section class="banner">
+<div class="banner-content">
+    <div align ="center">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.rt2JEJTYl3h2dqztKzrabgHaCw?pid=Api&P=0&h=180" class="banner-logo">
+<section class="bg-dark text-white text-center py-5">
+<div class="container">
+<h1>Our Delicious Menu</h1>
+<p>Freshly prepared dishes made with love</p>
+</div>
+</section>
+<div class="container my-4">
+<div class="row">
+<div class="col-md-6 mb-3">
+<input type="text"
+class="form-control"
+placeholder="Search Food Item...">
+</div>
+<div class="col-md-6 mb-3">
+<select class="form-select">
+<option>All Categories</option>
+<option>Veg</option>
+<option>Non-Veg</option>
+<option>Desserts</option>
+</select>
+</div>
+</div>
+</div>
+<div class="container mb-5">
+<div class="alert alert-warning text-center">
+<h4>
+🔥 Today's Offer
+</h4>
+Get 20% OFF on Biryani Orders Above ₹500
+</div>
+</div>
+<div class="badge bg-danger mb-2">
+Best Seller
+</div>
+
+<h4>Biryani</h4>
+        <div class="container py-5">
+<div class="row">
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse1.mm.bing.net/th/id/OIP.tQHQ1U2uUdAZXyMv6oSydgHaFj?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Pizza</h4>
+<p>₹299</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.w7Q15q3R2iRluW-C8GKTOgHaEp?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Spring Rolls</h4>
+<p>₹159</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.dR9yg7LotMt56V4DB6llaQHaE7?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Manchurian</h4>
+<p>₹299</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.r85nH_iV7sX6hONLt09H2wHaE7?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Burger</h4>
+<p>₹199</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.-_GcVNk_S3101vvkVEfC0gHaE8?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Rogan Josh</h4>
+<p>₹229</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.IZRoDcNTXx5wk08O8hzXrwHaEC?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Biryani</h4>
+<p>₹249</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+    -
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.u705MvSP-86gshCwYOBEHQHaE7?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Dal Makhani</h4>
+<p>₹199</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.R-Yx0dm0gqFM3YMPPhZCMQHaFl?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>chilli Chicken</h4>
+<p>₹169</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.YxCjeX9AsbTMdqARxLcBTgHaE8?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Grilled fish(one piece)</h4>
+<p>₹119</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse1.mm.bing.net/th/id/OIP.6QIxyOXmVF4goDwyVBzgJwHaEU?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Sushi</h4>
+<p>₹159</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.sdCuMwSK3KLfQD-6J-mtWwHaHa?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Idli</h4>
+<p>₹49</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.AAEh5BmBs2IZ7HQRNVG2pwHaFo?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Dosa</h4>
+<p>₹49</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.rrPQwfOkEbGLhjJrbp7DswHaHa?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Momos</h4>
+<p>₹129</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.4samme6C3LlI8izW9djfDAHaIG?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Butter Chicken</h4>
+<p>₹179</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.GqUvr8wmgKYa7LL8YpnGMAHaE7?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>French Fries</h4>
+<p>₹99</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.o4tly7jCq4CFt7obSUOgIAHaEK?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Chicken 65</h4>
+<p>₹159</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.QA9QojQJ9hOFbQBtsa522gHaHa?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Thandoori Chicken</h4>
+<p>₹219</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.LRorO9eoX__28SlTrMuizAHaHZ?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Paneer Butter Masala</h4>
+<p>₹119</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.nsRO0D1s6jDn0xxeXgaKMgHaE8?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Noodles</h4>
+<p>₹99</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.LqYJjxjtJiG1qJODBgcs4gHaE8?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Sandwich</h4>
+<p>₹89</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.2btSPFAWf7ljHTgqlSzLJAHaE8?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Pastha</h4>
+<p>₹119</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.8UagT3WWGxruvIOqJTCPeQHaE8?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Caesar Salad</h4>
+<p>₹99</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse1.mm.bing.net/th/id/OIP.pwa25oZDquY0dmoA0RSS_wHaE8?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Garlic Bread</h4>
+<p>₹59</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.HdsKIQsnm60VQMMMKL5VMQHaFh?pid=Api&P=0&h=180"
+class="card-img-top" height="150">
+<div class="card-body text-center">
+<h4>Hot Dog</h4>
+<p>₹129</p>
+<div class="d-flex justify-content-center align-items-center gap-3">
+<button class="btn btn-danger minus">
+-
+</button>
+<span class="qty">0</span>
+<button class="btn btn-success plus">
++
+</button>
+</div>
+<button class="btn btn-warning mt-3 add-cart">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+let cartCount = 0;
+const plusBtns = document.querySelectorAll(".plus");
+const minusBtns = document.querySelectorAll(".minus");
+const addCartBtns = document.querySelectorAll(".add-cart");
+plusBtns.forEach(btn => {
+btn.addEventListener("click", () => {
+let qty =
+btn.parentElement.querySelector(".qty");
+qty.innerText =
+parseInt(qty.innerText) + 1;
+});
+});
+minusBtns.forEach(btn => {
+btn.addEventListener("click", () => {
+let qty =
+btn.parentElement.querySelector(".qty");
+let value = parseInt(qty.innerText);
+if(value > 0){
+qty.innerText = value - 1;
+}
+});
+});
+addCartBtns.forEach(btn => {
+btn.addEventListener("click", () => {
+let qty =
+btn.parentElement.querySelector(".qty");
+let value = parseInt(qty.innerText);
+if(value > 0){
+cartCount += value;
+document.getElementById("cart-count").innerText =
+cartCount;
+qty.innerText = 0;
+}
+});
+});
+</script>
+<section class="bg-dark text-white text-center py-4 mt-5">
+<h4>
+Thank You For Choosing SpicyBite
+</h4>
+<p>
+Fresh Food • Fast Service • Great Taste
+</p>
+</section>
+</body>
+</html>

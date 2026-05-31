@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SpicyBite Restaurant</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="top-bar">
+<div>
+<i class="fa-solid fa-envelope"></i>
+spicybite@gmail.com 
+<i class="fa-solid fa-phone"></i>
++91 9876543210
+</div>
+<div class="social-icons">
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-twitter"></i>
+<i class="fab fa-whatsapp"></i>
+</div>
+</div>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand fw-bold" href="#">SpicyBite</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto">
+    <li class="nav-item">
+<a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">
+Login
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#">
+<i class="fa-solid fa-cart-shopping"></i>
+Cart
+<span id="cart-count" class="badge bg-warning text-dark">0</span>
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link active" href="index.html">Home</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="aboutus.html">About</a>
+</li>
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+Food Menu
+</a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="#">Veg</a></li>
+<li><a class="dropdown-item" href="#">Non-Veg</a></li>
+<li><a class="dropdown-item" href="#">Desserts</a></li>
+</ul>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#gallery">Gallery</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+</ul>
+<form class="d-flex ms-3">
+<input class="form-control me-2" type="search" placeholder="Search">
+<button class="btn btn-warning" type="submit">
+<i class="fa-solid fa-search"></i>
+</button>
+</form>
+</div>
+</div>
+</nav>
+<section class="banner">
+<div class="banner-content">
+    <div align="center">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.rt2JEJTYl3h2dqztKzrabgHaCw?pid=Api&P=0&h=180" class="banner-logo">
+<h1>Welcome to SpicyBite</h1>
+<p>Delicious Food Served Fresh</p>
+<a href="menu.html"  target='blank' class="btn btn-warning btn-lg">
+Order Now
+</a></div>
+</div>
+</section>
+<section id="about" class="container py-5">
+<div class="row align-items-center">
+<div class="col-md-6">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" class="img-fluid rounded">
+</div>
+<div class="col-md-6">
+<h2>About Us</h2>
+<p>
+SpicyBite Restaurant offers delicious dishes with fresh ingredients and amazing taste.
+</p>
+<a href="aboutus.html" target='blank' class="btn btn-dark">Read More</a>
+</div>
+</div>
+</section>
+<section class="container py-5">
+<h2 class="text-center mb-4">Restaurant Highlights</h2>
+<div class="row text-center">
+<div class="col-md-3 mb-3">
+<div class="card shadow p-3">
+<h5>Orders Served</h5>
+<h2>50K+</h2>
+</div>
+</div>
+<div class="col-md-3 mb-3">
+<div class="card shadow p-3">
+<h5>Happy Customers</h5>
+<h2>20K+</h2>
+</div>
+</div>
+<div class="col-md-3 mb-3">
+<div class="card shadow p-3">
+<h5>Food Items</h5>
+<h2>100+</h2>
+</div>
+</div>
+<div class="col-md-3 mb-3">
+<div class="card shadow p-3">
+<h5>Experience</h5>
+<h2>6 Years</h2>
+</div>
+</div>
+</div>
+</section>
+<section class="container py-5">
+<div class="card shadow-lg p-4 text-center">
+<h2>Today's Special</h2>
+<h3 class="text-warning">
+Hyderabadi Dum Biryani
+</h3>
+<p>
+Enjoy 20% discount on our chef's special biryani today.
+</p>
+<a href="menu.html" class="btn btn-warning" target="blank">
+Order Special
+</a>
+</div>
+</section>
+<section class="container py-5">
+<h2 class="text-center mb-5">
+Customer Reviews
+</h2>
+<div class="row">
+<div class="col-md-4">
+<div class="card shadow p-3">
+<h5>Rahul</h5>
+<p>⭐⭐⭐⭐⭐</p>
+<p>Excellent food and fast service.</p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card shadow p-3">
+<h5>Priya</h5>
+<p>⭐⭐⭐⭐⭐</p>
+<p>Best biryani and desserts.</p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card shadow p-3">
+<h5>Arjun</h5>
+<p>⭐⭐⭐⭐</p>
+<p>Great ambience and tasty food.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="menu" class="menu-section py-5">
+<div class="container">
+<h2 class="text-center mb-5">Popular Dishes</h2>
+<div class="row">
+    <div class="col-md-4 mb-4">
+
+<div class="card food-card">
+<img src="https://tse1.mm.bing.net/th/id/OIP.tQHQ1U2uUdAZXyMv6oSydgHaFj?pid=Api&P=0&h=180" class="card-img-top" height="300" class="img-fluid rounded">
+<div class="card-body text-center">
+<h4>Pizza</h4>
+<p>Cheesy and delicious pizza.</p>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.r85nH_iV7sX6hONLt09H2wHaE7?pid=Api&P=0&h=180" class="card-img-top" height="300" class="img-fluid rounded">
+<div class="card-body text-center">
+<h4>Burger</h4>
+<p>Fresh burger with crispy fries.</p>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.IZRoDcNTXx5wk08O8hzXrwHaEC?pid=Api&P=0&h=180" class="card-img-top" height="300" class="img-fluid rounded">
+<div class="card-body text-center">
+<h4>Biryani</h4>
+<p>Traditional spicy biryani.</p>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.-_GcVNk_S3101vvkVEfC0gHaE8?pid=Api&P=0&h=180" class="card-img-top" height="300" class="img-fluid rounded">
+<div class="card-body text-center">
+<h4>Rogan Josh</h4>
+<p>Traditional spicy lamb curry.</p>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.u705MvSP-86gshCwYOBEHQHaE7?pid=Api&P=0&h=180" class="card-img-top"  height="300" class="img-fluid rounded">
+<div class="card-body text-center">
+<h4>Dal Makhani</h4>
+<p>Authentic Creamy Dal Makhani – rich and flavorful.</p>
+
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="card food-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.R-Yx0dm0gqFM3YMPPhZCMQHaFl?pid=Api&P=0&h=180" class="card-img-top" height="300" class="img-fluid rounded">
+<div class="card-body text-center">
+<h4>Chilli chicken</h4>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="container py-5">
+<h2 class="text-center mb-5">
+Meet Our Chef
+</h2>
+<div class="row align-items-center">
+<div class="col-md-4 text-center">
+<img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?w=500"
+class="img-fluid rounded-circle"
+width="250">
+</div>
+<div class="col-md-8">
+<h3>Chef Rajesh Kumar</h3>
+<p>
+Our head chef has over 15 years of experience creating
+delicious Indian and international dishes using fresh ingredients.
+</p>
+</div>
+</div>
+</section>
+<section id="gallery" class="container py-5">
+<h2 class="text-center mb-5">Food Gallery</h2>
+<div class="row justify-content-center g-3">
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.YxCjeX9AsbTMdqARxLcBTgHaE8?pid=Api&P=0&h=180" height="180" class="img-fluid rounded">
+<div class="card-body text-center">
+<h6>Grilled Fish</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse1.mm.bing.net/th/id/OIP.6QIxyOXmVF4goDwyVBzgJwHaEU?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Sushi</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.HdsKIQsnm60VQMMMKL5VMQHaFh?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Hot Dog</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse1.mm.bing.net/th/id/OIP.pwa25oZDquY0dmoA0RSS_wHaE8?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Garlic Bread</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.8UagT3WWGxruvIOqJTCPeQHaE8?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Caesar Salad</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.w7Q15q3R2iRluW-C8GKTOgHaEp?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Spring Rolls</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.dR9yg7LotMt56V4DB6llaQHaE7?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Manchurian</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.dV5iSXdvqXsz7LR7jBH1QwHaEO?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Pizza</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.2btSPFAWf7ljHTgqlSzLJAHaE8?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Pasta</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.LqYJjxjtJiG1qJODBgcs4gHaE8?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Sandwich</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.nsRO0D1s6jDn0xxeXgaKMgHaE8?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Noodles</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.LRorO9eoX__28SlTrMuizAHaHZ?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Paneer Butter Masala</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.QA9QojQJ9hOFbQBtsa522gHaHa?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Tandoori Chicken</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.o4tly7jCq4CFt7obSUOgIAHaEK?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Chicken 65</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.GqUvr8wmgKYa7LL8YpnGMAHaE7?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>French Fries</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.0cuqCOlogwe5Zu87tFAbQgHaE8?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Biryani</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.4samme6C3LlI8izW9djfDAHaIG?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Butter Chicken</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.rrPQwfOkEbGLhjJrbp7DswHaHa?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Momos</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.AAEh5BmBs2IZ7HQRNVG2pwHaFo?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Dosa</h6>
+</div>
+</div>
+</div>
+<div class="col-md-3 mb-4">
+<div class="card gallery-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.sdCuMwSK3KLfQD-6J-mtWwHaHa?pid=Api&P=0&h=180" height="180" class="img-fluid rounded"
+class="card-img-top gallery-img">
+<div class="card-body text-center">
+<h6>Idli</h6>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="container py-5">
+<h2 class="text-center mb-5">
+Why Choose SpicyBite?
+</h2>
+<div class="row text-center">
+<div class="col-md-3">
+<h1>🍽️</h1>
+<h5>Fresh Food</h5>
+</div>
+<div class="col-md-3">
+<h1>🚚</h1>
+<h5>Fast Delivery</h5>
+</div>
+<div class="col-md-3">
+<h1>👨‍🍳</h1>
+<h5>Expert Chefs</h5>
+</div>
+<div class="col-md-3">
+<h1>⭐</h1>
+<h5>Quality Service</h5>
+</div>
+</div>
+</section>
+<section id="contact" class="contact-section py-5">
+<div class="container">
+<h2 class="text-center mb-5">Book a Table</h2>
+<div class="row justify-content-center">
+<div class="col-md-6">
+<form id="bookingForm">
+<input type="text" class="form-control mb-3" placeholder="Your Name" required>
+<input type="email" class="form-control mb-3" placeholder="Your Email" required>
+<input type="date" class="form-control mb-3" required>
+<textarea class="form-control mb-3" rows="4" placeholder="Message"></textarea>
+<button class="btn btn-warning w-100">
+Book Now
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<footer>
+<div class="container">
+<div class="row">
+<div class="col-md-4">
+<h4>SpicyBite</h4>
+<p>Fresh and tasty food everyday.</p>
+</div>
+<div class="col-md-4">
+<h4>Quick Links</h4>
+<ul class="footer-links">
+<li><a href="#">Home</a></li>
+<li><a href="#">Menu</a></li>
+<li><a href="#">Gallery</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</div>
+<div class="col-md-4">
+<h4>Follow Us</h4>
+<div class="footer-icons">
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-twitter"></i>
+</div>
+</div>
+</div>
+<hr>
+<p class="text-center">
+© 2026 SpicyBite Restaurant
+</p>
+</div>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
